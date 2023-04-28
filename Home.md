@@ -11,7 +11,7 @@ If you're looking for the MarrowSDK wiki, you can find it [here](https://github.
 
 ### Flasks Setup
 ***
-Watch a step-by-step [Flasks Basics Guide on YouTube](replaceme) or follow the written guide below.
+Watch a step-by-step [Flasks Basics Guide on YouTube](https://youtu.be/Ov4L-jLeSzQ) or follow the written guide below.
 1. Set up the MarrowSDK in Unity as explained in the [original MarrowSDK wiki](https://github.com/StressLevelZero/MarrowSDK/wiki/#project-setup).
 2. Import the required Package using the Package Manager. 
  i. Window → Package Manager. In the upper-left corner, Select `+` → `Add package from git URL...` the following link:  
