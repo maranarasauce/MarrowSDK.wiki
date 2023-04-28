@@ -2,14 +2,6 @@ Welcome to the Flasks Wiki. This is a public resource containing usage documenta
 
 If you're looking for the MarrowSDK wiki, you can find it [here](https://github.com/StressLevelZero/MarrowSDK/wiki).
 
-### Table of Contents
-***
-- [Requirements]()  
-- [Flasks Setup]()  
-- [Flask Creation]()
-  - [Creating an Elixir]()  
-  - [Defining a Flask Label]()
-  - [Stirring]()  
 ### Requirements
 ***
 - Unity Version `2021.3.5f1`
